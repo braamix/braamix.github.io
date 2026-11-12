@@ -1,8 +1,8 @@
-Y:ed25519 Q2nMm6V+JrMiNoyZe2JLzIdK3WjWYle3fLEfDt15ccpg4= wu8esQfJ4A8qrqAxkTeVi7Cx9i1N34KNJK1aQYbnaOeYx0+C347ajBjlkfE1Vw/R4tVZyK/46ytKIaAe8KnrDA==
+Y:ed25519 Q2nMm6V+JrMiNoyZe2JLzIdK3WjWYle3fLEfDt15ccpg4= zNBtArBhb+6x+R/UHCZiRFkCALpD/R1mZicYRRcqx9fX+kjmqlGCFNn930FNF1RsNbuDaC6gzm9FUBHLYt01Cw==
 
 X:1
 N:https://braamix.github.io
-G:73
+G:74
 E:1818806400000
 T:Braam applications
 
@@ -13,6 +13,14 @@ S:60303
 I:168139
 T:Colossal Cave Adventure
 p:cmd:adventure=1.0-r9
+
+C:Q2O8bNXbxW1ySF+8pvTB6VpxwbJFVEPmHzZEZEtuP7/vY=
+P:apl
+V:0.1-r0
+S:147751
+I:412044
+T:APL2 interpreter
+p:cmd:apl=0.1-r0
 
 C:Q2dnTdd+oJN9B7QVslsV5r6hXg0MR7PT8tiW3KjkXZQ3k=
 P:asciiclock
